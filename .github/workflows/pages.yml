@@ -30,7 +30,7 @@ jobs:
         env:
           DEMO_BASE: /school-search/
           VITE_SKOLO_SAKA_ORIGIN: https://www.skolosaka.co.za
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: demo/dist
 
